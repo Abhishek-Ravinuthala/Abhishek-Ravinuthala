@@ -8,4 +8,4 @@ Away from my keyboard, I'm into strength training, rock climbing, and finding in
 
 Let's connect!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek%20Ravinuthala-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhishekravinuthala/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhishekravinuthala/)
