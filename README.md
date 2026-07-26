@@ -7,3 +7,5 @@ I enjoy building software that scales, experimenting with AI, and exploring syst
 Away from my keyboard, I'm into strength training, rock climbing, and finding inspiration for my next project.
 
 Let's connect!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek%20Ravinuthala-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhishekravinuthala/)
